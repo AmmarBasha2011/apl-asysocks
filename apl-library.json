@@ -3,7 +3,7 @@
  "package": "asysocks",
  "version": "1.0.0",
  "title": "مكتبة asysocks للغة APL",
- "description": "مكتبة asysocks للغة APL. كلمات عربية للغة APL تلف حزمة asysocks.",
+ "description": "بروتوكول SOCKS غير المتزامن بأسماء عربية: رسائل SOCKS4 وردودها وتحويلها إلى بايتات.",
  "entry": "asysocks_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
